@@ -1,1 +1,1 @@
-study how to use
+[Angular 模板语法 —— 表达式上下文]（https://github.com/luchaohai/AngularAnnotation/wiki/Angular---%E6%A8%A1%E6%9D%BF%E8%AF%AD%E6%B3%95-%E2%80%94%E2%80%94-%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%B8%8A%E4%B8%8B%E6%96%87）
